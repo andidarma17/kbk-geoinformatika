@@ -3,6 +3,7 @@ import SectionHeader from "../components/SectionHeader";
 import MockFlag from "../components/MockFlag";
 import LabCard from "../components/LabCard";
 import { usePageMeta } from "../utils/usePageMeta";
+import { asset } from "../utils/asset.js";
 
 // Put photos in frontend/public/labs/ and reference them as "/labs/xxx.jpg"
 const labs = [
@@ -15,7 +16,7 @@ const labs = [
   },
   {
     name: "Laboratory of Photogrammetry Engineering and Remote Sensing",
-    image: "/labs/photogrammetry-rs.jpg",
+    image: asset("/labs/photogrammetry-rs.jpg"),
     description:
       "[Placeholder] UAV photogrammetry, satellite image processing, and time-series analysis of land and coastal change.",
     focus: ["Photogrammetry", "Remote Sensing", "UAV"]

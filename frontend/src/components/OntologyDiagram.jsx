@@ -1,4 +1,5 @@
-const diagramUrl = "/field-of-study-ontology.svg";
+import { asset } from "../utils/asset.js";
+const diagramUrl = asset("/field-of-study-ontology.svg");
 
 export default function OntologyDiagram({ areas = [], epistemologies = [], loading = false, error = false }) {
   return (

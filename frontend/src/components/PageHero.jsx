@@ -1,4 +1,5 @@
 import { useId } from "react";
+import { asset } from "../utils/asset.js";
 
 // Quiet, subject-specific line drawings keep the existing navy headers legible.
 function HeroDrawing({ theme }) {
@@ -70,7 +71,7 @@ export default function PageHero({ theme = "research", className = "py-20", chil
   return (
     <section className={`relative isolate overflow-hidden bg-navy text-white ${className}`}>
       {theme === "about" ? <>
-        <img src="/watermarked_img_15718748158720810915.jpg" alt="" aria-hidden="true"
+        <img src={asset("/watermarked_img_15718748158720810915.jpg")} alt="" aria-hidden="true"
           className="absolute inset-0 h-full w-full object-cover object-center pointer-events-none" />
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-navy/95 to-navy/80" />
       </> : <svg aria-hidden="true" focusable="false" viewBox="0 0 600 360"

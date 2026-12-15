@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
+import { asset } from "../utils/asset.js";
 
 const navStructure = [
   { type: "path", to: "/", label: "Home" },
@@ -114,7 +115,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 bg-white border-b border-gray-200">
       <div className="max-w-6xl mx-auto px-6 md:px-8 py-3 flex items-center justify-between">
         <Link to="/" className="shrink-0" aria-label="KBK Geoinformatika — Home">
-          <img src="/geoinfo.svg" alt="KBK Geoinformatika" width="1360" height="300" className="h-12 w-auto max-w-full object-contain" />
+          <img src={asset("/geoinfo.svg")} alt="KBK Geoinformatika" width="1360" height="300" className="h-12 w-auto max-w-full object-contain" />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-7">

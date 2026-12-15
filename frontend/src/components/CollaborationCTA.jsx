@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
+import { asset } from "../utils/asset.js";
 
 // Background source: https://geodesi.ugm.ac.id/wp-content/uploads/sites/8/2026/04/Untitled-design-8.png
 export default function CollaborationCTA({ id }) {
   return (
     <section id={id} className="relative isolate overflow-hidden bg-navy-dark text-white">
-      <img src="/collaboration-geodesi.png" alt="" aria-hidden="true" loading="lazy" decoding="async"
+      <img src={asset("/collaboration-geodesi.png")} alt="" aria-hidden="true" loading="lazy" decoding="async"
         className="absolute inset-0 w-full h-full object-cover object-[72%_center] pointer-events-none" />
       <div aria-hidden="true" className="absolute inset-0 bg-navy-dark/85" />
       <div className="relative max-w-6xl mx-auto px-6 md:px-8 py-14 flex flex-wrap items-center justify-between gap-6">

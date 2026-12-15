@@ -56,12 +56,13 @@
 // }
 
 import { Link } from "react-router-dom";
+import { asset } from "../utils/asset.js";
 
 export default function Hero() {
   return (
     <section className="relative bg-navy text-white overflow-hidden min-h-[calc(100svh-4rem)] flex items-center py-12">
       <img
-        src="/watermarked_img_15718748158720810915.jpg"
+        src={asset("/watermarked_img_15718748158720810915.jpg")}
         alt=""
         aria-hidden="true"
         className="absolute inset-0 w-full h-full object-cover opacity-[0.16] pointer-events-none"

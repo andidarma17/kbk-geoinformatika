@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { asset } from "../utils/asset.js";
 
 function ContactIcon({ kind }) {
   const paths = {
@@ -19,7 +20,7 @@ export default function Footer() {
           <div>
             {/* Add your logo here */}
             <img 
-              src="/ugm-logo.png" 
+              src={asset("/ugm-logo.png")} 
               alt="KBK Geoinformatika Logo" 
               className="h-20 w-auto mb-4" 
             />
